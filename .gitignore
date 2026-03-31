@@ -1,0 +1,17 @@
+# PDFs (no subir documentos al repo)
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Archivos temporales de impresión
+_tmp_p*.bmp
+
+# OS
+.DS_Store
+Thumbs.db
